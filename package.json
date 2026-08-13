@@ -1,0 +1,17 @@
+{
+  "name": "hetvi-malaviya-portfolio",
+  "version": "1.0.0",
+  "description": "Full-Stack Portfolio Application for Hetvi Malaviya (MongoDB + Express + React)",
+  "scripts": {
+    "start": "npm run start:server",
+    "start:server": "cd server && npm start",
+    "start:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["portfolio", "mongodb", "full-stack", "react", "express", "fastapi", "ai"],
+  "author": "Hetvi Malaviya",
+  "license": "ISC"
+}
